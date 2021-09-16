@@ -114,3 +114,13 @@ table{
 td{
   text-align: center;
 }
+@media only screen and (max-width: 1024px) {
+section {
+  width: 80%;
+}
+input[type="text"],
+input[type="mail"],
+input[type="password"] {
+  width: 80%;
+}
+}
