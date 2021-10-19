@@ -1,30 +1,4 @@
 <?php
-// // database connection code
-// // $con = mysqli_connect('localhost', 'database_user', 'database_password','database');
-
-// $conn = new mysqli('localhost', 'root', 'root','clinic management');
-
-// // get the post records
-// $name = $_POST['name'];
-// $email = $_POST['email'];
-// $password = $_POST['password'];
-
-// // database insert SQL code
-// if($conn->connect_error){
-// 		echo "$conn->connect_error";
-// 		die("Connection Failed : ". $conn->connect_error);
-// 	} 
-// 	else {
-// 		$stmt = $conn->prepare("INSERT INTO `patient_login` (`id`, `full_name`, `email`, `password`) VALUES ('0', '$name','$email','$password')");
-// 		$execval = $stmt->execute();
-// 		echo $execval;
-// 		echo "Login successful";
-// 		$stmt->close();
-// 		$conn->close();
-// 	}
-?>
-
-<?php
 // Initialize the session
 session_start();
  
@@ -121,9 +95,6 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
 	<link rel = "stylesheet" href = "login.css">
 </head>
 <body>
-	<div class="title">
-		<h1>LOGIN</h1>
-    </div>
     <?php 
         if(!empty($login_err)){
             echo '<div class="alert alert-danger">' . $login_err . '</div>';
@@ -132,6 +103,9 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
 
     <div class="section">
     	<section name="registration">
+    		<div class="title">
+				<h1>LOGIN</h1>
+    		</div>
             <form action="<?php echo htmlspecialchars($_SERVER["PHP_SELF"]); ?>" method="post">
                 <table>
                     <tr>
@@ -154,8 +128,8 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
                         <td><input type="submit" name="login" value="LOGIN"></td>
                     </tr>
                 </table>
-                <p>Don't have an account? <a href="register.php">Sign up now</a>.</p>
-            </form>
+            </form><br>
+            <a href="registration.html">Don't have an account yet?</a><br>
         </section>
     </div>
 </body>
