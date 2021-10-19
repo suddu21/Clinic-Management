@@ -2,7 +2,7 @@
 // database connection code
 // $con = mysqli_connect('localhost', 'database_user', 'database_password','database');
 
-$conn = new mysqli('localhost', 'root', '','clinic');
+$conn = new mysqli('localhost', 'root', 'root','clinic management');
 
 // get the post records
 $name = $_POST['name'];
